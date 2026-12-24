@@ -1,0 +1,5 @@
+bin/
+obj/
+dist/
+*.html
+!src/report.html
